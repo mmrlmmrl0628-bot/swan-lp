@@ -13,14 +13,16 @@
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#f6f1e7;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;color:#333}
-  main{max-width:640px;margin:0 auto;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.08);padding-bottom:96px}
+  main{max-width:640px;margin:0 auto;background:#fff;box-shadow:0 0 24px rgba(0,0,0,.08);padding-bottom:110px}
   header{display:flex;justify-content:center;padding:14px 0;background:#fff}
   header img{width:72px;height:72px;object-fit:contain}
-  main > img{display:block;width:100%;height:auto}
-  .cta{display:block;margin:24px 20px;padding:18px 0;border-radius:999px;background:#06C755;color:#fff;text-align:center;
-       font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 6px 0 #04913d}
-  .cta small{display:block;font-weight:400;font-size:12px;opacity:.9;margin-top:2px}
-  .fixed{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);width:min(600px,calc(100% - 24px));margin:0;z-index:10}
+  main img{display:block;width:100%;height:auto}
+  .line-btn{display:block;background:#fff}
+  .line-btn img{animation:pulse 1.8s ease-in-out infinite;transform-origin:center}
+  .line-btn:active img{transform:scale(.97)}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .fixed{position:fixed;left:50%;bottom:6px;transform:translateX(-50%);width:min(440px,94%);z-index:10}
+  .fixed img{display:block;width:100%;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
   footer{text-align:center;font-size:12px;color:#999;padding:24px 0 8px}
 </style>
 </head>
@@ -28,16 +30,14 @@
 <main>
   <header><img src="images/logo.jpg" alt="SWAN liver office"></header>
   <img src="images/01.jpg" alt="SWAN liver office ライバー募集">
-  <img src="images/02.png" alt="">
+  <a class="line-btn" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener"><img src="images/02.png" alt="LINEで無料相談・応募する"></a>
   <img src="images/03.jpg" alt="">
-  <a class="cta" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener">LINEで相談する<small>初期費用・所属費 0円｜未経験OK</small></a>
   <img src="images/04.jpg" alt="">
   <img src="images/05.jpg" alt="">
   <img src="images/06.jpg" alt="">
-  <img src="images/07.png" alt="">
-  <a class="cta" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener">LINEで相談する<small>マネージャーが直接お返事します</small></a>
+  <a class="line-btn" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener"><img src="images/07.png" alt="LINEで無料相談・応募する"></a>
   <footer>© SWAN liver office</footer>
 </main>
-<a class="cta fixed" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener">LINEで無料相談</a>
+<a class="fixed" href="https://lin.ee/5iet9Pr" target="_blank" rel="noopener"><img src="images/02.png" alt="LINEで無料相談・応募する"></a>
 </body>
 </html>
